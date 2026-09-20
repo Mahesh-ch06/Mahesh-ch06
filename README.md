@@ -25,12 +25,12 @@ I am a Machine Learning and Software Developer with a huge love for Python, Gene
   </a>
   &nbsp;
   <a href="https://github.com/Mahesh-ch06?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20Repos-86-0284c7?style=for-the-badge&logo=github&logoColor=white" alt="Public Repositories" />
+    <img src="https://img.shields.io/badge/Public%20Repos-85-0284c7?style=for-the-badge&logo=github&logoColor=white" alt="Public Repositories" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/Private%20Repos-20%2B-7c3aed?style=for-the-badge&logo=git&logoColor=white" alt="Private Repositories" />
+  <img src="https://img.shields.io/badge/Private%20Repos-46-7c3aed?style=for-the-badge&logo=git&logoColor=white" alt="Private Repositories" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Total%20Repos-100%2B-059669?style=for-the-badge&logo=codefactor&logoColor=white" alt="Total Repositories" />
+  <img src="https://img.shields.io/badge/Total%20Repos-131-059669?style=for-the-badge&logo=codefactor&logoColor=white" alt="Total Repositories" />
 </p>
 
 <div style="clear: both;"></div>
@@ -207,3 +207,84 @@ I am a Computer Science undergraduate specializing in **Artificial Intelligence 
     ├── Advanced Data Structures & Algorithms
     ├── Scalable Backend Architecture & System Design
     └── Full-Stack Modern Web Engineering
+```
+
+> 🎯 **Core Objective:** Developing robust, production-grade AI systems with high reliability, low latency, and tangible real-world utility.
+
+---
+
+### 📊 GitHub Activity & Analytics
+
+<div align="center">
+
+  <table border="0">
+    <tr>
+      <td>
+        <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Mahesh-ch06&show_icons=true&include_all_commits=true&count_private=true&theme=nightowl&hide_border=true" alt="GitHub Stats" />
+      </td>
+      <td>
+        <img height="180" src="https://streak-stats.demolab.com?user=Mahesh-ch06&theme=nightowl&hide_border=true" alt="Streak Stats" />
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <img src="https://ghchart.rshah.org/79d3c3/Mahesh-ch06" alt="GitHub Contribution Calendar" width="95%" />
+
+  <br><br>
+
+  <table border="0">
+    <tr>
+      <td align="center">
+        <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mahesh-ch06&layout=compact&langs_count=8&theme=nightowl&hide_border=true" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
+
+</div>
+
+---
+
+### 📬 Connect With Me
+
+<div align="center">
+
+Let's collaborate on AI systems, software products, or open-source initiatives!
+
+<br>
+
+<a href="https://www.mahesh.contact/">
+  <img src="https://img.shields.io/badge/Personal%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/mahesh-chitikeshi-b7a0982b9/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:chitikeshimahesh6@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+&nbsp;
+<a href="https://github.com/Mahesh-ch06">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br><br>
+
+```
+  ,___,
+  [O.o]   🦉 "Building intelligent systems. Solving real problems. Learning continuously."
+  /)__)
+   ""
+```
+
+<b>Crafted with passion & curiosity · Mahesh Chitikeshi</b>
+
+<br><br>
+
+<a href="https://github.com/Mahesh-ch06">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=65&section=footer" alt="Footer Waving" width="100%" />
+</a>
+
+</div>
