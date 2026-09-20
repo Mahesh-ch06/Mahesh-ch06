@@ -16,7 +16,7 @@ I am a Machine Learning and Software Developer with a huge love for Python, Gene
   <li>✨ Student of life :)</li>
   <li>🌱 I’m currently learning DSA, focusing on dynamic programming and graph algorithms.</li>
   <li>👨‍💻 Interested in collaborating on developing a DSA resource website.</li>
-  <li>💻 Visit my <a href="https://www.mahesh.contact/">Portfolio</a> for more details about me.</li>
+  <li>💻 Visit my <a href="https://www.mahesh06.in/">Portfolio</a> for more details about me.</li>
 </ul>
 
 <p align="left">
@@ -254,7 +254,7 @@ Let's collaborate on AI systems, software products, or open-source initiatives!
 
 <br>
 
-<a href="https://www.mahesh.contact/">
+<a href="https://www.mahesh06.in/">
   <img src="https://img.shields.io/badge/Personal%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 &nbsp;
