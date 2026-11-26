@@ -1,112 +1,40 @@
 # Mahesh Chitikeshi
 
-**AI/ML Developer · Software Engineer · Student Tech Leader**
+I’m a computer science student at SR University, graduating in 2027. I’ve organized campus hackathons and maintained the platform students used to sign up for them. These days I work on SRU Buddy, an admissions assistant built around questions like “With my marks, what would my first year actually cost?”
 
-B.Tech in Computer Science & Engineering (Artificial Intelligence & Machine Learning) | SR University
-
-[Portfolio](https://www.mahesh06.in/) · [LinkedIn](https://www.linkedin.com/in/mahesh-chitikeshi-b7a0982b9/) · [Email](mailto:chitikeshimahesh6@gmail.com)
-
----
-
-I build AI-powered applications and full-stack software that solve practical problems. My work focuses on connecting large language models with reliable backend systems, structured data and intuitive user experiences.
-
-Alongside my engineering work, I have led a university technical community, organized student learning initiatives and built platforms that support everyday campus life. I value thoughtful engineering, collaboration and continuous learning.
-
-## Highlights
-
-| Leadership | Competitive achievement | Professional development |
-| :--- | :--- | :--- |
-| President, SR University AI/ML Club | 2nd Place, Anveshan Hackathon 2025 (Zonal) | Microsoft Certified: Azure AI Fundamentals (AI-900) |
-| Community of 1,500+ students | Advanced to the international level | Academic Excellence Award, 2024–2025 |
+[Portfolio](https://www.mahesh06.in/) · [LinkedIn](https://www.linkedin.com/in/mahesh-chitikeshi-b7a0982b9/) · [Email me](mailto:chitikeshimahesh6@gmail.com)
 
 ## Selected projects
 
-### [SR-Agentic-AI](https://github.com/Mahesh-ch06/SR-Agentic-AI)
-*Agentic AI · Document Intelligence · Local LLMs*
+### SRU Buddy
 
-An AI platform that brings together tool-assisted workflows, contextual memory, document retrieval and automated data analysis.
+I worked on the scholarship and fee conversation. An applicant shares their board, marks, and preferred course, then sees how a merit scholarship and any special concessions affect their estimated tuition.
 
-- Integrates local LLM execution with retrieval-augmented generation (RAG).
-- Supports Excel and tabular data analysis, document intelligence and vector search.
-- Combines AI orchestration with a FastAPI backend.
+One detail I tested was whether the assistant remembered a student’s marks when they moved from checking eligibility to asking about fees. Across four rounds of testing, each with 1,000 simulated students, I checked how it handled both typed questions and suggested replies.
 
-**Stack:** Python · LangChain · Ollama · ChromaDB · FastAPI
+[Try SRU Buddy](https://sru.edu.in/sru-buddy-widget) · [View the code](https://github.com/Nikhil18N/University-AI)
 
-### SR University AI Assistant
-*Conversational AI · University Information Systems*
+### SR University AI/ML Club Platform
 
-A domain-focused AI assistant designed to make university academic and administrative information easier to access.
+As club president in 2025–26, I helped run Python workshops and hackathons for a community of **1,500+ students**. I also maintained the platform we used to run those events. Students could register and earn Activity Coins for participating, while organizers could track sign-ups and attendance in one place.
 
-- Retrieves relevant information from university policies and syllabi using RAG.
-- Uses semantic search and contextual responses to support student queries.
-- Incorporates student verification and personalized assistance.
+Built with Next.js, Node.js, and MongoDB. [Visit the club](https://sruaiml.club/)
 
-**Stack:** LLMs · RAG · Agentic AI · Vector Databases · FastAPI
+### SR-Agentic-AI
 
-### SRU AIML Club Platform
-*Community Platform · Full-Stack Development*
+A Python project for working with documents and spreadsheets using a local language model. It can retrieve relevant passages from a document or run an analysis on tabular data. I used Ollama to run the model locally, ChromaDB to search document passages, and FastAPI to expose those tools through an API.
 
-A digital platform supporting technical events, hackathons and student engagement across the university's AI/ML community.
+[Explore the code](https://github.com/Mahesh-ch06/SR-Agentic-AI)
 
-- Supports a community of **1,500+ students**.
-- Brings event registration and participation analytics into one platform.
-- Introduces Activity Coins, a gamified reward system for student engagement.
+## Other campus projects
 
-**Stack:** Next.js · React · Node.js · Express · MongoDB · Tailwind CSS
+- **CampusCart** lets hostel students order food and track an order while vendors manage dispatch. [Open CampusCart](https://campuscart-murex.vercel.app/)
+- **UniSyntx** is a mobile lost-and-found app. Students can filter items by tag and submit a claim so the finder can verify ownership.
+- **SR University AI Assistant** helps students find answers in university policies and course syllabi using document retrieval.
 
-<details>
-<summary><b>More projects</b></summary>
+## Education and recognition
 
-### UniSyntx
-
-A campus lost-and-found platform designed to connect students with missing items through searchable listings, tag-based filtering and verified claims.
-
-**Stack:** React Native · Node.js · Express · MongoDB · Firebase Authentication
-
-### CampusCart
-
-A campus-focused food and snack ordering platform featuring order tracking, vendor dashboards, product discovery and a loyalty rewards system.
-
-**Stack:** React · Node.js · Express · MongoDB · Tailwind CSS
-
-</details>
-
-[Explore my repositories](https://github.com/Mahesh-ch06?tab=repositories) · [View my portfolio](https://www.mahesh06.in/)
-
-## Technical skills
-
-| Area | Technologies |
-| :--- | :--- |
-| Programming | Python, Java, C++, C, JavaScript |
-| AI & Machine Learning | Generative AI, Agentic AI, LLMs, RAG, TensorFlow, PyTorch, scikit-learn, OpenCV |
-| AI Engineering | LangChain, LlamaIndex, Ollama, ChromaDB, Vector Search |
-| Backend Development | FastAPI, Node.js, Express.js, Django, Flask |
-| Frontend & Mobile | React, Next.js, React Native, HTML, CSS, Tailwind CSS |
-| Databases & Authentication | MongoDB, MySQL, Redis, Firebase Authentication |
-| Developer Tools | Docker, Linux, Git, GitHub, Postman, VS Code |
-| Computer Science | Data Structures, Algorithms, Backend Architecture, System Design |
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,fastapi,react,nextjs,nodejs,tensorflow,pytorch,mongodb,docker,git,linux&perline=14" alt="Selected technologies: Python, Java, C++, JavaScript, FastAPI, React, Next.js, Node.js, TensorFlow, PyTorch, MongoDB, Docker, Git and Linux" />
-</p>
-
-## Leadership & recognition
-
-- **President — SR University AI/ML Club:** Led a student technical community, supporting workshops, hackathons and collaborative learning initiatives.
-- **Anveshan Hackathon 2025:** Secured second place at the zonal level and advanced to the international level at Chitkara University, Punjab.
-- **Academic Excellence Award (2024–2025):** Recognized for academic performance in the AI & ML department at SR University.
-- **Microsoft Certified: Azure AI Fundamentals (AI-900).**
-
-## Currently exploring
-
-- Reliable agentic AI workflows, retrieval systems and LLM orchestration.
-- Scalable backend architecture, system design and practical AI deployment.
-- Advanced data structures and algorithms, particularly dynamic programming and graph algorithms.
-
----
-
-## Let's connect
-
-I'm interested in opportunities to contribute to AI/ML engineering, software development and applied AI products, as well as collaborations with people who enjoy solving meaningful technical problems.
-
-**[Portfolio](https://www.mahesh06.in/)** · **[LinkedIn](https://www.linkedin.com/in/mahesh-chitikeshi-b7a0982b9/)** · **[Email](mailto:chitikeshimahesh6@gmail.com)**
+- **B.Tech in Computer Science & Engineering (AI & ML)**, SR University, Class of 2027.
+- **Anveshan 2025** — My team placed second at the zonal competition and advanced to the international final at Chitkara University.
+- **Academic Excellence Award** — AI & ML Department, SR University, 2024–25.
+- **Microsoft Certified: Azure AI Fundamentals** (AI-900).
